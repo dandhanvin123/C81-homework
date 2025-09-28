@@ -1,0 +1,26 @@
+<html>
+    <body>
+        <p>Array sorting methods homework</p>
+        <button onclick="Ascending()">Ascending Order</button>
+        <button onclick="Descending()">Descending Order</button>
+        <p id="result"></p>
+        <p id="result1"></p>
+        <script>
+            var points = [3,34,7,9,87,72,54];
+            document.getElementById("result").innerHTML = points;
+            function Ascending(){
+                points.sort(function(a,b){return a - b});
+                document.getElementById("result").innerHTML = points;
+            }
+             function Descending(){
+                points.sort(function(a,b){return b - a});
+                document.getElementById("result").innerHTML = points;
+                        }
+                        function Division(num){
+                            return num/10
+                        }
+                        var newarray = points.map(Division)
+                        document.getElementById("result1").innerHTML = newarray;
+        </script>
+    </body>
+</html>
